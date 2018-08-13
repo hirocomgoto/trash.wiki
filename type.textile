@@ -1,2 +1,13 @@
+#永続的な変更
+semanage fcontext --add --type タイプ　ファイル
+restorecon ファイル
+
+
+
+
+
+
+
+
 パス 　タイプ
 /samba/share 　samba_share_t
