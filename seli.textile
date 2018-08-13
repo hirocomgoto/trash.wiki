@@ -1,0 +1,8 @@
+yum -y install policycoreutils-python
+  
+#MLS / MCS対応非ベースポリシーモジュール作成
+checkmodule -m -M -o httpd.mod 〇〇〇.te
+#ポリシーモジュールをパッケージ化
+semodule_package -o △△△.pp -m httpd.mod
+#インストール
+semodule -i=△△△.p
