@@ -9,5 +9,8 @@ restorecon ファイル
 
 
 
-パス 　タイプ
+パス 　　　　　 タイプ
 /samba/share 　samba_share_t
+.crt　　　　　　httpd_config_t
+.key	       httpd_sys_script_exec_t
+SSLPassPhraseDialog exec:〇〇〇 httpd_sys_script_exec_t
