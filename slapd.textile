@@ -1,0 +1,5 @@
+#journalctl -ex |grep slapd
+slapd[29431]: daemon: bind(8) failed errno=98 (Address already in use)
+ 
+ 
+ポートが被ってるらしいからlsofとかでみつけてkillしたらなおった
