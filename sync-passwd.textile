@@ -1,0 +1,6 @@
+#パスワードの同期をとる
+unix password sync = yes
+#passwd指定、rootが実行
+passwd program = /usr/bin/passwd %u
+#chatの文字列指定
+passwd chat = * %n\n * %n\n *
