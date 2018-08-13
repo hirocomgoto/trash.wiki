@@ -1,0 +1,2 @@
+パス 　タイプ
+/samba/share 　samba_share_t
